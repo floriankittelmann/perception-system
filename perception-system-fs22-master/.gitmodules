@@ -1,0 +1,6 @@
+[submodule "zed-ros2-wrapper"]
+	path = zed-ros2-wrapper
+	url = https://github.com/stereolabs/zed-ros2-wrapper.git
+[submodule "zur_zed_perception/zur_zed_perception/yolov5"]
+	path = zur_zed_perception/zur_zed_perception/yolov5
+	url = https://github.com/ultralytics/yolov5.git

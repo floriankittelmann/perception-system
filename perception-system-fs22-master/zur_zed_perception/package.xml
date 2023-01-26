@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>zur_zed_perception</name>
+  <version>0.0.0</version>
+  <description>TODO: Package description</description>
+  <maintainer email="kitteflo@students.zhaw.ch">florian</maintainer>
+  <license>TODO: License declaration</license>
+
+  <exec_depend>python-skimage-pip</exec_depend>
+  <!--
+    Please install pytorch manually to install everything correctly: https://pytorch.org/
+    pip3 install torch==1.11.0+cu115 torchvision==0.12.0+cu115 torchaudio==0.11.0+cu115 -f https://download.pytorch.org/whl/cu115/torch_stable.html
+    sudo apt install python3-tf2-geometry-msgs
+  -->
+  <exec_depend>python-pytorch-pip</exec_depend>
+  <exec_depend>python3-pandas</exec_depend>
+  <exec_depend>python3-tqdm</exec_depend>
+  <exec_depend>python3-seaborn</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+  <exec_depend>python-opencv</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>common_interfaces</exec_depend>
+  <exec_depend>pcl_ros</exec_depend>
+  <exec_depend>image_geometry</exec_depend>
+  <exec_depend>tf_transformations</exec_depend>
+  <exec_depend>python-transforms3d-pip</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <exec_depend>tf2_geometry_msgs</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
